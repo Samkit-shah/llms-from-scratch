@@ -1,3 +1,5 @@
+> **Study fork:** start with [START-HERE.md](START-HERE.md) for one-click Colab notebooks for every chapter, my from-scratch build, and the progress tracker.
+
 # Build a Large Language Model (From Scratch)
 
 This repository contains the code for developing, pretraining, and finetuning a GPT-like LLM and is the official code repository for the book [Build a Large Language Model (From Scratch)](https://amzn.to/4fqvn0D).
